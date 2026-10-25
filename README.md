@@ -1,4 +1,4 @@
-# Audioreactive usermod
+# Audioreactive V2 usermod
 
 Enables controlling LEDs via audio input. Audio source can be a microphone or analog-in (AUX) using an appropriate adapter.
 Supported microphones range from analog (MAX4466, MAX9814, ...) to digital (INMP441, ICS-43434, ...).
